@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solusi profesional instalasi CCTV dan jaringan internet untuk rumah, gedung, dan instansi. Berpengalaman 5+ tahun dengan 100+ project selesai. Konsultasi gratis!">
+    <meta name="keywords" content="CCTV, instalasi jaringan, internet, keamanan, survei gratis, Jakarta">
+    <meta name="author" content="Solusi Keamanan & Jaringan Terpercaya">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Solusi Keamanan & Jaringan Terpercaya - CCTV & Internet Installation">
+    <meta property="og:description" content="Instalasi CCTV & Jaringan Internet untuk Rumah, Gedung & Instansi. Gratis Survei & Konsultasi!">
+    <meta property="og:site_name" content="Solusi Keamanan">
+    
+    <title>Solusi Keamanan & Jaringan Terpercaya | CCTV & Internet Installation</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%231e40af'>📹</text></svg>">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS (Animate On Scroll) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #1e40af;
+            --secondary-color: #334155;
+            --accent-color: #0ea5e9;
+        }
+        
+        * {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+        }
+        
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            bottom: -50px;
+            left: -50px;
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(30, 64, 175, 0.15);
+            border-color: #1e40af;
+        }
+        
+        .package-card {
+            transition: all 0.3s ease;
+            position: relative;
+            border: 2px solid #e2e8f0;
+        }
+        
+        .package-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 50px rgba(30, 64, 175, 0.2);
+            border-color: #1e40af;
+        }
+        
+        .package-card.featured {
+            border-color: #1e40af;
+            background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+            transform: scale(1.05);
+        }
+        
+        .badge-featured {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1e40af;
+            color: white;
+            padding: 4px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(30, 64, 175, 0.3);
+        }
+        
+        .cta-button:active {
+            transform: translateY(0);
+        }
+        
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            z-index: 999;
+            text-decoration: none;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+        }
+        
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .mobile-menu.active {
+            max-height: 400px;
+        }
+        
+        .highlight-text {
+            color: #1e40af;
+            font-weight: 600;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 1rem;
+        }
+        
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: #64748b;
+            margin-bottom: 3rem;
+        }
+        
+        .advantage-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .advantage-icon {
+            width: 40px;
+            height: 40px;
+            background: #dbeafe;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1e40af;
+            flex-shrink: 0;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: #1e40af;
+            box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+        }
+        
+        .form-input.error {
+            border-color: #ef4444;
+        }
+        
+        .error-message {
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 4px;
+            display: none;
+        }
+        
+        .error-message.show {
+            display: block;
+        }
+        
+        .success-message {
+            background: #dcfce7;
+            border: 1px solid #86efac;
+            color: #166534;
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            display: none;
+        }
+        
+        .success-message.show {
+            display: block;
+        }
+        
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            aspect-ratio: 1;
+        }
+        
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(30, 64, 175, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+        
+        .feature-badge {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .nav-link {
+            color: #334155;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .nav-link:hover {
+            color: #1e40af;
+        }
+        
+        .price-display {
+            font-size: 2rem;
+            color: #1e40af;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .whatsapp-btn {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+            }
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1e40af;
+        }
+        
+        .stat-label {
+            color: #64748b;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <span style="font-size: 1.5rem;">📹</span>
+                    <span class="font-bold text-lg highlight-text">Solusi Keamanan</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex gap-8">
+                    <a href="#home" class="nav-link">Beranda</a>
+                    <a href="#layanan" class="nav-link">Layanan</a>
+                    <a href="#paket" class="nav-link">Paket</a>
+                    <a href="#kontak" class="nav-link">Kontak</a>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="md:hidden" id="menu-toggle">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="mobile-menu md:hidden" id="mobile-menu">
+                <a href="#home" class="block py-2 nav-link">Beranda</a>
+                <a href="#layanan" class="block py-2 nav-link">Layanan</a>
+                <a href="#paket" class="block py-2 nav-link">Paket</a>
+                <a href="#kontak" class="block py-2 nav-link">Kontak</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white py-20 md:py-32 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <!-- Left Content -->
+                <div class="z-20" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">
+                        Solusi Keamanan & <span class="text-blue-200">Jaringan Terpercaya</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-blue-100 mb-6">
+                        Instalasi CCTV & Jaringan Internet untuk Rumah, Gedung & Instansi
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <span class="bg-blue-500 px-4 py-2 rounded-full text-sm font-semibold">
+                            ✓ Berpengalaman 5+ Tahun
+                        </span>
+                        <span class="bg-blue-500 px-4 py-2 rounded-full text-sm font-semibold">
+                            ✓ 100+ Project Selesai
+                        </span>
+                    </div>
+                    
+                    <a href="#kontak" class="inline-block">
+                        <button class="cta-button text-white px-8 py-4 rounded-lg font-bold text-lg flex items-center gap-2 mb-4">
+                            <i class="fas fa-phone"></i> Konsultasi Gratis
+                        </button>
+                    </a>
+                    <p class="text-blue-100 text-sm">📍 Free Site Survey untuk area Jakarta & sekitarnya</p>
+                </div>
+                
+                <!-- Right Illustration -->
+                <div class="relative h-80 md:h-96" data-aos="fade-left">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-300 to-blue-500 rounded-2xl opacity-20"></div>
+                    <div class="absolute inset-4 flex items-center justify-center text-8xl">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="absolute top-8 right-8 text-6xl animate-pulse">📡</div>
+                    <div class="absolute bottom-8 left-8 text-6xl animate-pulse" style="animation-delay: 0.3s;">🔒</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="layanan" class="py-20 bg-gradient-to-b from-white to-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-center" data-aos="fade-up">Layanan Kami</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up">Dua solusi utama untuk kebutuhan keamanan dan konektivitas Anda</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- CCTV Service -->
+                <div class="service-card bg-white p-8 rounded-xl" data-aos="fade-up">
+                    <div class="text-5xl mb-4">
+                        <i class="fas fa-camera text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Instalasi CCTV</h3>
+                    <p class="text-gray-600 mb-6">
+                        Sistem pengawasan modern dengan teknologi terkini untuk perlindungan maksimal aset dan keamanan Anda.
+                    </p>
+                    
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Kamera Full HD & 4K</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>DVR/NVR berkualitas tinggi</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Night vision & motion detection</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Remote viewing via smartphone</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Garansi resmi & after-sales support</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Network Service -->
+                <div class="service-card bg-white p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-5xl mb-4">
+                        <i class="fas fa-wifi text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Instalasi Jaringan Internet</h3>
+                    <p class="text-gray-600 mb-6">
+                        Solusi jaringan modern yang cepat, stabil, dan aman untuk mendukung operasional bisnis Anda.
+                    </p>
+                    
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Router & switch enterprise</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Kabel UTP Cat6/Cat6a/Fiber optic</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Managed switch & VLAN</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Backup line & redundancy</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✓</span>
+                            <span>Konfigurasi & monitoring 24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="section-title">Mengapa Memilih Kami?</h2>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2">Tim Bersertifikat</h4>
+                            <p class="text-gray-600">Teknisi kami memiliki sertifikasi internasional dan pengalaman bertahun-tahun di industri.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2">Garansi Resmi</h4>
+                            <p class="text-gray-600">Semua equipment dilindungi garansi resmi dari manufaktur dan garansi instalasi kami.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2">Support 24/7</h4>
+                            <p class="text-gray-600">Tim after-sales kami siap membantu Anda kapan saja jika ada kendala atau pertanyaan.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2">Free Site Survey</h4>
+                            <p class="text-gray-600">Kami memberikan survei lokasi gratis untuk menentukan solusi terbaik untuk kebutuhan Anda.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-2">Equipment Berkualitas</h4>
+                            <p class="text-gray-600">Kami hanya menggunakan equipment terpercaya dari brand ternama dengan standar internasional.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Tahun Pengalaman</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Project Selesai</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Kepuasan Klien</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Support Aktif</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl mt-8">
+                        <h4 class="font-bold text-lg text-gray-900 mb-4">Target Klien Kami</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600">🏠</span> Rumah Pribadi & Perumahan
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600">🏢</span> Gedung Perkantoran & Mall
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600">🏛️</span> Instansi Pemerintah
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600">🏭</span> Industri & Manufaktur
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <span class="text-blue-600">🏫</span> Sekolah & Universitas
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CCTV Packages Section -->
+    <section id="paket" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-center" data-aos="fade-up">Paket CCTV</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up">Pilih paket yang sesuai dengan kebutuhan keamanan Anda</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <!-- Basic Package -->
+                <div class="package-card bg-white rounded-xl p-8" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Basic</h3>
+                    <p class="text-gray-600 mb-6">Paket dasar untuk keamanan awal</p>
+                    
+                    <div class="price-display">Rp 3.500.000</div>
+                    <p class="text-gray-600 text-sm mb-6">Instalasi & kabel termasuk</p>
+                    
+                    <div class="space-y-4 mb-8 border-y py-6">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-camera text-blue-600"></i>
+                            <span class="font-semibold">2 Kamera 2MP</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-hdd text-blue-600"></i>
+                            <span class="font-semibold">DVR 1080p</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-database text-blue-600"></i>
+                            <span class="font-semibold">Storage 500GB</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <p class="font-semibold text-gray-900 mb-3">Fitur Unggulan:</p>
+                        <div class="space-y-2">
+                            <span class="feature-badge">Night Vision</span>
+                            <span class="feature-badge">Motion Detection</span>
+                            <span class="feature-badge">Remote Viewing</span>
+                            <span class="feature-badge">1 Year Warranty</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20paket%20CCTV%20Basic" target="_blank">
+                        <button class="w-full cta-button text-white py-3 rounded-lg font-bold">
+                            Pilih Paket
+                        </button>
+                    </a>
+                </div>
+                
+                <!-- Standard Package (Featured) -->
+                <div class="package-card featured bg-white rounded-xl p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="badge-featured">RECOMMENDED</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Standard</h3>
+                    <p class="text-gray-600 mb-6">Paket populer untuk keamanan menengah</p>
+                    
+                    <div class="price-display">Rp 6.500.000</div>
+                    <p class="text-gray-600 text-sm mb-6">Instalasi & kabel termasuk</p>
+                    
+                    <div class="space-y-4 mb-8 border-y py-6">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-camera text-blue-600"></i>
+                            <span class="font-semibold">4 Kamera 4MP</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-hdd text-blue-600"></i>
+                            <span class="font-semibold">NVR 4K</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-database text-blue-600"></i>
+                            <span class="font-semibold">Storage 1TB</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <p class="font-semibold text-gray-900 mb-3">Fitur Unggulan:</p>
+                        <div class="space-y-2">
+                            <span class="feature-badge">Night Vision</span>
+                            <span class="feature-badge">Motion Detection</span>
+                            <span class="feature-badge">Remote Viewing</span>
+                            <span class="feature-badge">2 Years Warranty</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20paket%20CCTV%20Standard" target="_blank">
+                        <button class="w-full cta-button text-white py-3 rounded-lg font-bold">
+                            Pilih Paket
+                        </button>
+                    </a>
+                </div>
+                
+                <!-- Premium Package -->
+                <div class="package-card bg-white rounded-xl p-8" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Premium</h3>
+                    <p class="text-gray-600 mb-6">Paket lengkap untuk keamanan maksimal</p>
+                    
+                    <div class="price-display">Rp 12.000.000</div>
+                    <p class="text-gray-600 text-sm mb-6">Instalasi & kabel termasuk</p>
+                    
+                    <div class="space-y-4 mb-8 border-y py-6">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-camera text-blue-600"></i>
+                            <span class="font-semibold">8 Kamera 5MP</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-hdd text-blue-600"></i>
+                            <span class="font-semibold">NVR Pro 4K</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-database text-blue-600"></i>
+                            <span class="font-semibold">Storage 2TB</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <p class="font-semibold text-gray-900 mb-3">Fitur Unggulan:</p>
+                        <div class="space-y-2">
+                            <span class="feature-badge">Night Vision Pro</span>
+                            <span class="feature-badge">Motion Detection AI</span>
+                            <span class="feature-badge">Remote Viewing</span>
+                            <span class="feature-badge">3 Years Warranty</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20paket%20CCTV%20Premium" target="_blank">
+                        <button class="w-full cta-button text-white py-3 rounded-lg font-bold">
+                            Pilih Paket
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Network Packages Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-center" data-aos="fade-up">Paket Jaringan Internet</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up">Solusi jaringan yang cepat, stabil, dan dapat diandalkan</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <!-- Small Office -->
+                <div class="package-card bg-white rounded-xl p-8" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Small Office</h3>
+                    <p class="text-gray-600 mb-6">Untuk kantor kecil atau toko</p>
+                    
+                    <div class="price-display">Rp 5.000.000</div>
+                    <p class="text-gray-600 text-sm mb-6">Instalasi & konfigurasi termasuk</p>
+                    
+                    <div class="space-y-4 mb-8 border-y py-6">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-wifi text-blue-600"></i>
+                            <span class="font-semibold">Coverage 50m²</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-users text-blue-600"></i>
+                            <span class="font-semibold">Hingga 20 Users</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-network-wired text-blue-600"></i>
+                            <span class="font-semibold">UTP Cat6</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <p class="font-semibold text-gray-900 mb-3">Spesifikasi:</p>
+                        <div class="space-y-2">
+                            <span class="feature-badge">Router Gigabit</span>
+                            <span class="feature-badge">Managed Switch</span>
+                            <span class="feature-badge">1 AP WiFi 6</span>
+                            <span class="feature-badge">1 Year Warranty</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20paket%20Jaringan%20Small%20Office" target="_blank">
+                        <button class="w-full cta-button text-white py-3 rounded-lg font-bold">
+                            Pilih Paket
+                        </button>
+                    </a>
+                </div>
+                
+                <!-- Medium Building (Featured) -->
+                <div class="package-card featured bg-white rounded-xl p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="badge-featured">RECOMMENDED</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Medium Building</h3>
+                    <p class="text-gray-600 mb-6">Untuk gedung bertingkat</p>
+                    
+                    <div class="price-display">Rp 15.000.000</div>
+                    <p class="text-gray-600 text-sm mb-6">Instalasi & konfigurasi termasuk</p>
+                    
+                    <div class="space-y-4 mb-8 border-y py-6">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-wifi text-blue-600"></i>
+                            <span class="font-semibold">Coverage 200m²</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-users text-blue-600"></i>
+                            <span class="font-semibold">Hingga 50 Users</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-network-wired text-blue-600"></i>
+                            <span class="font-semibold">UTP Cat6a</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <p class="font-semibold text-gray-900 mb-3">Spesifikasi:</p>
+                        <div class="space-y-2">
+                            <span class="feature-badge">Router Enterprise</span>
+                            <span class="feature-badge">Managed Switch + VLAN</span>
+                            <span class="feature-badge">4 AP WiFi 6E</span>
+                            <span class="feature-badge">2 Years Warranty</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20paket%20Jaringan%20Medium%20Building" target="_blank">
+                        <button class="w-full cta-button text-white py-3 rounded-lg font-bold">
+                            Pilih Paket
+                        </button>
+                    </a>
+                </div>
+                
+                <!-- Enterprise -->
+                <div class="package-card bg-white rounded-xl p-8" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Enterprise</h3>
+                    <p class="text-gray-600 mb-6">Untuk perusahaan besar</p>
+                    
+                    <div class="price-display">Rp 35.000.000</div>
+                    <p class="text-gray-600 text-sm mb-6">Instalasi & konfigurasi termasuk</p>
+                    
+                    <div class="space-y-4 mb-8 border-y py-6">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-wifi text-blue-600"></i>
+                            <span class="font-semibold">Coverage 500m²+</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-users text-blue-600"></i>
+                            <span class="font-semibold">100+ Users</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-network-wired text-blue-600"></i>
+                            <span class="font-semibold">Fiber Optic</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <p class="font-semibold text-gray-900 mb-3">Spesifikasi:</p>
+                        <div class="space-y-2">
+                            <span class="feature-badge">Router Pro + Firewall</span>
+                            <span class="feature-badge">Core Switch + VLAN</span>
+                            <span class="feature-badge">8+ AP WiFi 6E Pro</span>
+                            <span class="feature-badge">3 Years Warranty</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/6281234567890?text=Saya%20tertarik%20dengan%20paket%20Jaringan%20Enterprise" target="_blank">
+                        <button class="w-full cta-button text-white py-3 rounded-lg font-bold">
+                            Pilih Paket
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Portfolio Section -->
+    <section class="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-center" data-aos="fade-up">Portfolio Proyek</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up">Lihat hasil kerja kami pada berbagai jenis lokasi</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+                <!-- Perkantoran -->
+                <div class="portfolio-item" data-aos="fade-up">
+                    <div class="aspect-square bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-8xl">
+                        🏢
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="text-center">
+                            <p class="font-bold text-lg">Perkantoran</p>
+                            <p class="text-sm mt-2">15+ Project</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Rumah -->
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="aspect-square bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center text-8xl">
+                        🏠
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="text-center">
+                            <p class="font-bold text-lg">Rumah Pribadi</p>
+                            <p class="text-sm mt-2">35+ Project</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sekolah -->
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="aspect-square bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center text-8xl">
+                        🏫
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="text-center">
+                            <p class="font-bold text-lg">Sekolah & Kampus</p>
+                            <p class="text-sm mt-2">12+ Project</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pabrik -->
+                <div class="portfolio-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="aspect-square bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center text-8xl">
+                        🏭
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="text-center">
+                            <p class="font-bold text-lg">Industri</p>
+                            <p class="text-sm mt-2">8+ Project</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="kontak" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-center" data-aos="fade-up">Hubungi Kami</h2>
+            <p class="section-subtitle text-center" data-aos="fade-up">Silakan hubungi kami untuk konsultasi gratis atau pertanyaan lainnya</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
+                <!-- Contact Info -->
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-8">Informasi Kontak</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/6281234567890" target="_blank" class="flex items-start gap-4 p-6 bg-gradient-to-r from-green-50 to-green-100 rounded-xl hover:shadow-lg transition-all">
+                            <div class="text-3xl text-green-600">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-2">WhatsApp</h4>
+                                <p class="text-green-700 font-semibold text-lg">0812-3456-7890</p>
+                                <p class="text-gray-600 text-sm mt-1">Chat dengan kami langsung</p>
+                            </div>
+                        </a>
+                        
+                        <!-- Email -->
+                        <a href="mailto:info@namaperusahaan.com" class="flex items-start gap-4 p-6 bg-gradient-to-r from-blue-50 to-blue-100 rounded-xl hover:shadow-lg transition-all">
+                            <div class="text-3xl text-blue-600">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-2">Email</h4>
+                                <p class="text-blue-700 font-semibold">info@namaperusahaan.com</p>
+                                <p class="text-gray-600 text-sm mt-1">Kami akan merespons dalam 24 jam</p>
+                            </div>
+                        </a>
+                        
+                        <!-- Address -->
+                        <div class="flex items-start gap-4 p-6 bg-gradient-to-r from-purple-50 to-purple-100 rounded-xl">
+                            <div class="text-3xl text-purple-600">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-2">Alamat</h4>
+                                <p class="text-gray-700 font-semibold">Jl. Contoh No. 123</p>
+                                <p class="text-gray-700 font-semibold">Jakarta Selatan 12345</p>
+                                <p class="text-gray-600 text-sm mt-1">Area layanan: Jakarta & Sekitarnya</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Working Hours -->
+                        <div class="flex items-start gap-4 p-6 bg-gradient-to-r from-orange-50 to-orange-100 rounded-xl">
+                            <div class="text-3xl text-orange-600">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-2">Jam Operasional</h4>
+                                <p class="text-gray-700">Senin - Jumat: 08:00 - 17:00</p>
+                                <p class="text-gray-700">Sabtu: 08:00 - 14:00</p>
+                                <p class="text-gray-700">Minggu: Tutup</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-8">Form Kontak</h3>
+                    
+                    <form id="contactForm" class="space-y-5">
+                        <div class="success-message" id="successMessage">
+                            <i class="fas fa-check-circle mr-2"></i> Pesan Anda berhasil dikirim! Kami akan menghubungi Anda segera.
+                        </div>
+                        
+                        <!-- Nama -->
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Nama Lengkap</label>
+                            <input type="text" id="nama" name="nama" class="form-input" placeholder="Masukkan nama Anda" required>
+                            <span class="error-message" id="namaError"></span>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="contoh@email.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        
+                        <!-- No Telepon -->
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Nomor Telepon</label>
+                            <input type="tel" id="telepon" name="telepon" class="form-input" placeholder="08xx-xxxx-xxxx" required>
+                            <span class="error-message" id="teleponError"></span>
+                        </div>
+                        
+                        <!-- Layanan -->
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Layanan yang Diinginkan</label>
+                            <select id="layanan" name="layanan" class="form-input" required>
+                                <option value="">-- Pilih Layanan --</option>
+                                <option value="CCTV">Instalasi CCTV</option>
+                                <option value="Jaringan">Instalasi Jaringan Internet</option>
+                                <option value="Keduanya">CCTV & Jaringan Internet</option>
+                            </select>
+                            <span class="error-message" id="layananError"></span>
+                        </div>
+                        
+                        <!-- Pesan -->
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Pesan</label>
+                            <textarea id="pesan" name="pesan" class="form-input" rows="5" placeholder="Jelaskan kebutuhan Anda..." required></textarea>
+                            <span class="error-message" id="pesanError"></span>
+                        </div>
+                        
+                        <button type="submit" class="w-full cta-button text-white py-3 rounded-lg font-bold flex items-center justify-center gap-2">
+                            <i class="fas fa-send"></i> Kirim Pesan
+                        </button>
+                    </form>
+                    
+                    <p class="text-center text-gray-600 text-sm mt-6">
+                        Atau langsung hubungi kami via WhatsApp untuk respons lebih cepat
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-slate-800 to-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span style="font-size: 1.5rem;">📹</span>
+                        <span class="font-bold text-lg">Solusi Keamanan</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Solusi keamanan dan jaringan terpercaya untuk kebutuhan Anda.</p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#home" class="hover:text-white transition">Beranda</a></li>
+                        <li><a href="#layanan" class="hover:text-white transition">Layanan</a></li>
+                        <li><a href="#paket" class="hover:text-white transition">Paket</a></li>
+                        <li><a href="#kontak" class="hover:text-white transition">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="font-bold mb-4">Layanan</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#layanan" class="hover:text-white transition">Instalasi CCTV</a></li>
+                        <li><a href="#layanan" class="hover:text-white transition">Instalasi Jaringan</a></li>
+                        <li><a href="#kontak" class="hover:text-white transition">Free Site Survey</a></li>
+                        <li><a href="#kontak" class="hover:text-white transition">24/7 Support</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Social Media -->
+                <div>
+                    <h4 class="font-bold mb-4">Ikuti Kami</h4>
+                    <div class="flex gap-4">
+                        <a href="https://wa.me/6281234567890" target="_blank" class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center hover:bg-green-700 transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center hover:bg-red-700 transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="border-gray-700 my-8">
+            
+            <!-- Bottom Footer -->
+            <div class="flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+                <p>&copy; 2025 Solusi Keamanan & Jaringan Terpercaya. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Solusi%20Keamanan%2C%20saya%20ingin%20konsultasi%20tentang%20layanan%20Anda" target="_blank" class="whatsapp-btn" title="Chat via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            offset: 100,
+            once: true,
+            easing: 'ease-in-out'
+        });
+        
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuToggle.addEventListener('click', function() {
+            mobileMenu.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+            });
+        });
+        
+        // Form Validation
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        const validateField = (fieldId, validationType = 'text') => {
+            const field = document.getElementById(fieldId);
+            const errorElement = document.getElementById(fieldId + 'Error');
+            let isValid = false;
+            let errorMessage = '';
+            
+            switch(validationType) {
+                case 'email':
+                    isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value);
+                    errorMessage = 'Masukkan email yang valid';
+                    break;
+                case 'phone':
+                    isValid = /^(\+62|0)[0-9]{9,12}$/.test(field.value.replace(/-/g, ''));
+                    errorMessage = 'Masukkan nomor telepon yang valid (08xx-xxxx-xxxx)';
+                    break;
+                case 'text':
+                    isValid = field.value.trim().length >= 3;
+                    errorMessage = 'Kolom ini harus diisi dengan minimal 3 karakter';
+                    break;
+                case 'select':
+                    isValid = field.value !== '';
+                    errorMessage = 'Silakan pilih salah satu opsi';
+                    break;
+                case 'textarea':
+                    isValid = field.value.trim().length >= 10;
+                    errorMessage = 'Pesan harus minimal 10 karakter';
+                    break;
+            }
+            
+            if (!isValid) {
+                field.classList.add('error');
+                errorElement.textContent = errorMessage;
+                errorElement.classList.add('show');
+            } else {
+                field.classList.remove('error');
+                errorElement.classList.remove('show');
+            }
+            
+            return isValid;
+        };
+        
+        // Real-time validation
+        document.getElementById('nama').addEventListener('blur', () => validateField('nama', 'text'));
+        document.getElementById('email').addEventListener('blur', () => validateField('email', 'email'));
+        document.getElementById('telepon').addEventListener('blur', () => validateField('telepon', 'phone'));
+        document.getElementById('layanan').addEventListener('change', () => validateField('layanan', 'select'));
+        document.getElementById('pesan').addEventListener('blur', () => validateField('pesan', 'textarea'));
+        
+        // Form Submit
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validate all fields
+            const isNamaValid = validateField('nama', 'text');
+            const isEmailValid = validateField('email', 'email');
+            const isTeleponValid = validateField('telepon', 'phone');
+            const isLayananValid = validateField('layanan', 'select');
+            const isPesanValid = validateField('pesan', 'textarea');
+            
+            if (isNamaValid && isEmailValid && isTeleponValid && isLayananValid && isPesanValid) {
+                // Show success message
+                successMessage.classList.add('show');
+                
+                // Get form data
+                const nama = document.getElementById('nama').value;
+                const email = document.getElementById('email').value;
+                const telepon = document.getElementById('telepon').value;
+                const layanan = document.getElementById('layanan').value;
+                const pesan = document.getElementById('pesan').value;
+                
+                // Create WhatsApp message
+                const whatsappMessage = `Halo, saya ingin menanyakan tentang layanan ${layanan}.\n\nNama: ${nama}\nEmail: ${email}\nTelepon: ${telepon}\nPesan: ${pesan}`;
+                const whatsappUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(whatsappMessage)}`;
+                
+                // Reset form
+                contactForm.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.classList.remove('show');
+                }, 5000);
+                
+                // Redirect to WhatsApp (optional)
+                // window.open(whatsappUrl, '_blank');
+            }
+        });
+        
+        // Smooth scroll behavior (already set in CSS, but adding backup for older browsers)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
